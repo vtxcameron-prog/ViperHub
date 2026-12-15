@@ -58,7 +58,7 @@ local function new(class, props, parent)
 end
 
 local function corner(obj, r)
-	return new("UICorner", { CornerRadius = UDim.new(0, r or 8) }, obj)
+	return new("UICorner", { CornerRadius = UDim.new(0, r or 2) }, obj)
 end
 
 local function stroke(obj, color, thick)
